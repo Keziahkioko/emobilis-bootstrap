@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="static/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home</title>
+</head>
+<body>
+<!--start of navbar-->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Chatgpt</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Courses
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">React</a></li>
+            <li><a class="dropdown-item" href="#">python</a></li>
+              <li><a class="dropdown-item" href="#">Django</a></li>
+
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Machine learning</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!--end of navbar-->
+
+<div class="container-fluid bg-primary p-3 text-danger text-center">
+    <h2>Welcome to Bootstrap</h2>
+</div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-4">
+            <h2>column one</h2>
+            <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab, architecto dicta eaque eos est explicabo facilis hic id molestias nisi perferendis quaerat repellat rerum sequi tempore ullam veritatis voluptatibus. Possimus!</p>
+        </div>
+        <div class="col-4">
+            <h2>column two</h2>
+            <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad aperiam debitis doloribus eos esse facilis iusto magnam, minima natus necessitatibus perspiciatis placeat possimus quae quis soluta veniam voluptate voluptates. Soluta.</p>
+        </div>
+        <div class="col-4">
+            <h2>column three</h2>
+            <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. A commodi cumque dolores itaque labore nemo nobis nostrum pariatur quas qui recusandae, reiciendis rem repellat rerum, sint. At ducimus inventore numquam.</p>
+
+        </div>
+
+    </div>
+<!--start of carousel-->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" >
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="static/images/880011ef8e8035cb0a069702ec7adc40.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/Manchester-City-Talking-Tactics.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/maxresdefault.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/r1551983_1296x518_5-2.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!--end of carousel-->
+</div>
+<!--start of card-->
+<div class="container">
+    <div class="row">
+<!--        column1-->
+        <div class="col-sm-4">
+            <div class="card" style="width: 18rem;">
+  <img src="static/images/saf1.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Tariffs</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-success">Explore Offers</a>
+  </div>
+</div>
+        </div>
+<!--        column2-->
+        <div class="col-sm-4">
+            <div class="card" style="width: 18rem;">
+  <img src="static/images/saf2.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Safaricom VoLTE</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-success">Find Out More</a>
+  </div>
+</div>
+        </div>
+<!--        column3-->
+        <div class="col-sm-4">
+            <div class="card" style="width: 18rem;">
+  <img src="static/images/saf3.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Reverse Call</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-success">Learn More</a>
+  </div>
+</div>
+        </div>
+    </div>
+</div>
+<button class="btn-success"><i class="bi bi-flag"></i></button>
+
+<script src="static/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
